@@ -1,0 +1,73 @@
+{
+  "module_id": "freebird.reference-definition-extensions.finrep",
+  "module_type": "reference_definition_extensions",
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/legal_reference.csv",
+      "output_file": "artefacts/smcubes_artefacts/legal_reference.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "legal_reference",
+      "row_selector": "rows freebird.reference-definitions.shared lacks",
+      "sha256": "77187d261fe534ef7fa52cc5d02a1f0ccc3b83a1bc89dc58b0214807626c0f85"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/member_hierarchy.csv",
+      "output_file": "artefacts/smcubes_artefacts/member_hierarchy.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "member_hierarchy",
+      "row_selector": "rows freebird.reference-definition-extensions.shared lacks",
+      "sha256": "9c46c22c41b8ebb86e4e517e0ebcf9d928abf68bbdc55c01d7c709a230e81a5f"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/member_hierarchy_node.csv",
+      "output_file": "artefacts/smcubes_artefacts/member_hierarchy_node.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "member_hierarchy_node",
+      "row_selector": "rows freebird.reference-definition-extensions.shared lacks",
+      "sha256": "1544ac0fe071a1a86c23ddb3e2dfcd364ba4e056000c1deafb80670b8a210d99"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/subdomain.csv",
+      "output_file": "artefacts/smcubes_artefacts/subdomain.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "subdomain",
+      "row_selector": "rows freebird.reference-definition-extensions.shared lacks",
+      "sha256": "69e3ec70a151f1ec3136c9accce5daa0806d6da96e706d3322bfd47083c05512"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/subdomain_enumeration.csv",
+      "output_file": "artefacts/smcubes_artefacts/subdomain_enumeration.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "subdomain_enumeration",
+      "row_selector": "rows freebird.reference-definition-extensions.shared lacks",
+      "sha256": "a8910bfbda31b2e907b79336c358f9b63d1908711b54e228ffd7875ad4edf5db"
+    }
+  ],
+  "notes": [
+    "What this release adds to freebird.reference-definition-extensions.shared, freebird.reference-definitions.shared, which stay as published."
+  ],
+  "artefact_paths": "module",
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.reference-definition-extensions.shared",
+      "freebird.reference-definitions.shared"
+    ]
+  },
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.reference-definition-extensions.shared": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definition-extensions.finrep",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.reference-definition-extensions.shared, modules/freebird.reference-definitions.shared"
+  }
+}
